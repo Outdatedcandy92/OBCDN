@@ -1,5 +1,7 @@
 # vscode
-.vscode 
+.vscode
+AGENTS.md
+editorconfig 
 
 # Intellij
 *.iml
@@ -20,3 +22,5 @@ data.json
 
 # Exclude macOS Finder (System Explorer) View States
 .DS_Store
+
+github
